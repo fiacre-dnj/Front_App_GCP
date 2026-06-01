@@ -1,0 +1,38 @@
+.page__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.page__header h1 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.page__actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.page__error {
+  background: var(--color-danger-soft);
+  color: var(--color-danger-dark);
+  padding: 0.6rem 0.75rem;
+  border-radius: var(--radius);
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.page__hint {
+  background: var(--color-primary-soft);
+  color: var(--color-primary-dark);
+  padding: 0.6rem 0.75rem;
+  border-radius: var(--radius);
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.page__loading {
+  color: var(--color-text-muted);
+}
